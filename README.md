@@ -1,3 +1,3 @@
-# Deniz Jasarbasic's Personal Site
+simple personal site built nextjs
 
-Built in Nextjs
+https://denizjasarbasic.com/
